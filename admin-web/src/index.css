@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Newsreader", ui-serif, Georgia, serif;
+
+  /* Terracotta — l'accent chaleureux de la cantine. */
+  --color-ember-50: #fdf4ee;
+  --color-ember-100: #fbe6d7;
+  --color-ember-200: #f6c9ac;
+  --color-ember-300: #efa477;
+  --color-ember-400: #e67f4c;
+  --color-ember-500: #d9612e;
+  --color-ember-600: #bb4a20;
+  --color-ember-700: #983a1c;
+  --color-ember-800: #7a301c;
+  --color-ember-900: #642a1b;
+
+  /* Feuille — le vert d'accompagnement (succès / disponible / actif). */
+  --color-leaf-50: #f2f8ee;
+  --color-leaf-100: #e1f0d7;
+  --color-leaf-200: #c3e0b1;
+  --color-leaf-300: #9dcb85;
+  --color-leaf-400: #78b25f;
+  --color-leaf-500: #59963f;
+  --color-leaf-600: #457831;
+  --color-leaf-700: #385f29;
+  --color-leaf-800: #2f4c24;
+  --color-leaf-900: #294020;
+
+  /* Neutres chauds — la base du shell admin. */
+  --color-ink-50: #f9f7f5;
+  --color-ink-100: #f1ede8;
+  --color-ink-200: #e2dbd3;
+  --color-ink-300: #cbbfb2;
+  --color-ink-400: #a89a89;
+  --color-ink-500: #8a7a68;
+  --color-ink-600: #6f5f4f;
+  --color-ink-700: #584b3e;
+  --color-ink-800: #362d24;
+  --color-ink-900: #241e18;
+  --color-ink-950: #17130f;
+
+  --shadow-soft: 0 1px 2px 0 rgb(36 30 24 / 0.04), 0 1px 12px -2px rgb(36 30 24 / 0.06);
+  --shadow-card: 0 1px 3px 0 rgb(36 30 24 / 0.05), 0 8px 24px -8px rgb(36 30 24 / 0.10);
+  --shadow-pop: 0 12px 32px -8px rgb(36 30 24 / 0.22), 0 4px 12px -4px rgb(36 30 24 / 0.12);
+
+  --animate-fade-in: fade-in 0.18s ease-out;
+  --animate-slide-up: slide-up 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-scale-in: scale-in 0.16s cubic-bezier(0.16, 1, 0.3, 1);
+
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes slide-up {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes scale-in {
+    from { opacity: 0; transform: scale(0.97); }
+    to { opacity: 1; transform: scale(1); }
+  }
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: var(--color-ink-50);
+    color: var(--color-ink-900);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  * {
+    border-color: var(--color-ink-200);
+  }
+
+  ::selection {
+    background-color: var(--color-ember-200);
+    color: var(--color-ember-900);
+  }
+
+  /* Chiffres alignés dans les tableaux et statistiques. */
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--color-ink-200);
+    border-radius: 999px;
+    border: 2px solid var(--color-ink-50);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--color-ink-300);
+  }
+}

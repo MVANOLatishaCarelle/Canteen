@@ -1,0 +1,31 @@
+name: meal_manager
+description: "Application Meal Manager — Cantine : gestion des repas, petits-déjeuners et avocats."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  # Pas de borne supérieure stricte : flutter_localizations impose une version
+  # précise d'intl selon le SDK Flutter installé, et pub doit pouvoir s'aligner
+  # dessus (au besoin, `flutter pub add intl` recalcule la contrainte exacte).
+  intl: ">=0.19.0 <1.0.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

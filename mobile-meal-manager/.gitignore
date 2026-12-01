@@ -1,0 +1,27 @@
+# Généré par Flutter / Dart.
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# pubspec.lock reste versionné : ceci est une application, pas un package
+# publié — on veut des builds reproductibles, pas une résolution flottante.
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Plateformes générées par `flutter create` (voir README).
+android/
+ios/
+web/
+macos/
+linux/
+windows/
+
+# macOS
+.DS_Store
